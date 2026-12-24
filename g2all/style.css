@@ -95,7 +95,10 @@ hr {
         background-size: 100% 100%, 100% 780px;
     }
 }
+
 body {
-    background: url(../img.jpg) no-repeat center center fixed !important;
-    background-size: cover !important;
+    background: #000 url(../img.jpg) no-repeat center center fixed !important;
+    background-size: contain !important;
 }
+
+
