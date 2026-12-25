@@ -1,5 +1,5 @@
 CACHE MANIFEST 
-# v7 fz3a
+# v8 fz3a
 
 CACHE:
 GoldHEN.svg
@@ -13,7 +13,8 @@ wobkot\userland.js
 wobkot\worker.js
 wobkot\ps4\afterglow.js
 wobkot\ps4\impl.js
-../logo.jpg
+../img.jpg
+
 
 
 NETWORK:
