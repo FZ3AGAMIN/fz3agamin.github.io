@@ -13,13 +13,17 @@ h2 { color: #ffffff; margin-top: 0px; font-size: 28px; }
 <body>
 <h1>FZ3A GAMING - 0931477862</h1>
 <h2>ليث شحادة - مصياف المدينة</h2>
-<div id="msgs">Loading GoldHEN... Please Wait</div>
+<div id="msgs">Checking Cache... Please Wait</div>
 <script>
 window.applicationCache.onprogress = function(e) {
     document.getElementById("msgs").innerHTML = "Installing Offline Cache: " + (Math.round(100 * (e.loaded / e.total))) + "%";
 };
 window.applicationCache.oncached = function() {
     document.getElementById("msgs").innerHTML = "Cache Installed 100%! Close & Re-Open Browser";
+};
+window.applicationCache.onupdateready = function() {
+    window.applicationCache.swapCache();
+    document.getElementById("msgs").innerHTML = "Cache Updated! Close & Re-Open Browser";
 };
 window.applicationCache.onnoupdate = function() {
     runExploit();
@@ -28,12 +32,10 @@ window.applicationCache.onerror = function() {
     runExploit();
 };
 function runExploit() {
+    document.getElementById("msgs").innerHTML = "Loading GoldHEN... Please Wait";
     var script = document.createElement('script');
     script.src = "wobkot/main.js";
     document.head.appendChild(script);
-}
-if (window.applicationCache.status == 0) {
-    runExploit();
 }
 </script>
 </body>
