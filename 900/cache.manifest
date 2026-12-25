@@ -1,8 +1,9 @@
 CACHE MANIFEST
-# v2 fz3a 900
+# v3 fz3a 900
 
 CACHE:
-/900/index.html
+cache.html
+index.html
 /g2all/wobkot/main.js
 /g2all/wobkot/goldhen.bin
 /g2all/wobkot/ps4/alert.js
