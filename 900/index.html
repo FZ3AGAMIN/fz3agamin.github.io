@@ -1,6 +1,5 @@
 <!DOCTYPE html>
-<html manifest="cache.manifest">
-  
+<html manifest="/900/cache.manifest">
 <head>
 <base href="../g2all/">
 <title>FZ3A GAMING - 0931477862</title>
@@ -16,9 +15,26 @@ h2 { color: #ffffff; margin-top: 0px; font-size: 28px; }
 <h2>ليث شحادة - مصياف المدينة</h2>
 <div id="msgs">Loading GoldHEN... Please Wait</div>
 <script>
-var script = document.createElement('script');
-script.src = "wobkot/main.js";
-document.head.appendChild(script);
+window.applicationCache.onprogress = function(e) {
+    document.getElementById("msgs").innerHTML = "Installing Offline Cache: " + (Math.round(100 * (e.loaded / e.total))) + "%";
+};
+window.applicationCache.oncached = function() {
+    document.getElementById("msgs").innerHTML = "Cache Installed 100%! Close & Re-Open Browser";
+};
+window.applicationCache.onnoupdate = function() {
+    runExploit();
+};
+window.applicationCache.onerror = function() {
+    runExploit();
+};
+function runExploit() {
+    var script = document.createElement('script');
+    script.src = "wobkot/main.js";
+    document.head.appendChild(script);
+}
+if (window.applicationCache.status == 0) {
+    runExploit();
+}
 </script>
 </body>
 </html>
