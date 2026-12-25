@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html manifest="cache.manifest">
+<head>
+<title>FZ3A GAMING - Cache</title>
+<style>
+body { background-color: #000000; color: #ffd700; text-align: center; font-family: Tahoma, sans-serif; margin-top: 150px; font-size: 32px; }
+</style>
+</head>
+<body>
+<div id="msgs">Installing Offline Cache: 0%</div>
+<script>
+window.applicationCache.onprogress = function(e) {
+    document.getElementById("msgs").innerHTML = "Installing Offline Cache: " + (Math.round(100 * (e.loaded / e.total))) + "%";
+};
+window.applicationCache.oncached = function() {
+    document.getElementById("msgs").innerHTML = "Cache Installed 100%! Now Open: fz3agamin.github.io/900/index.html";
+};
+window.applicationCache.onupdateready = function() {
+    window.applicationCache.swapCache();
+    document.getElementById("msgs").innerHTML = "Cache Updated! Now Open: fz3agamin.github.io/900/index.html";
+};
+</script>
+</body>
+</html>
