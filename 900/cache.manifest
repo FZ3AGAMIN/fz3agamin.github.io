@@ -1,0 +1,18 @@
+CACHE MANIFEST
+# v1 fz3a 900
+
+CACHE:
+index.html
+../g2all/wobkot/main.js
+../g2all/wobkot/goldhen.bin
+../g2all/wobkot/ps4/alert.js
+../g2all/wobkot/ps4/config.js
+../g2all/wobkot/ps4/exploit.js
+../g2all/wobkot/ps4/lapse.js
+../g2all/wobkot/ps4/payload.js
+../g2all/wobkot/ps4/utils.js
+../g2all/wobkot/ps4/afterglow.js
+../g2all/wobkot/ps4/impl.js
+
+NETWORK:
+*
