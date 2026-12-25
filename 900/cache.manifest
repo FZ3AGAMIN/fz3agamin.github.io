@@ -1,17 +1,15 @@
 CACHE MANIFEST
-# v3 fz3a 900
+# v4 fz3a 900
 
 CACHE:
 cache.html
 index.html
+/g2all/goldhen_2.4b19.3.bin
+/g2all/wobkot/kernel.js
 /g2all/wobkot/main.js
-/g2all/wobkot/goldhen.bin
-/g2all/wobkot/ps4/alert.js
-/g2all/wobkot/ps4/config.js
-/g2all/wobkot/ps4/exploit.js
-/g2all/wobkot/ps4/lapse.js
-/g2all/wobkot/ps4/payload.js
-/g2all/wobkot/ps4/utils.js
+/g2all/wobkot/misc.js
+/g2all/wobkot/userland.js
+/g2all/wobkot/worker.js
 /g2all/wobkot/ps4/afterglow.js
 /g2all/wobkot/ps4/impl.js
 
